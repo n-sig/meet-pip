@@ -32,7 +32,7 @@ und arbeitet nach, sobald es wieder geht.
 |---|---|
 | **Ziehen** | Dateien, Ordner, Links, Bilder auf Pip. Auch viele auf einmal. |
 | **Tippen** | Klick auf Pip öffnet eine Zeile. `Ctrl+Alt+D` von überall. |
-| **Sprechen** | Mikrofon-Knopf, reden, loslassen. Der Text wird zur Notiz, die Aufnahme hängt daneben. |
+| **Sprechen** | Sprechtaste im Quick-Input halten, reden, loslassen. Der Wortlaut wird zur Notiz, die Aufnahme hängt daneben. Einmal in den Einstellungen einschalten. |
 | **Senden an** | Rechtsklick auf eine Datei im Explorer → Senden an → MicDuck. |
 | **Zurückholen** | Acht Sekunden lang kannst du einen Drop wieder ausspucken lassen. |
 
