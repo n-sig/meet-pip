@@ -6,7 +6,7 @@
 
 **Wirf ihm etwas zu. Es liegt als Karteikarte in deinem Obsidian-Vault.**
 
-[MicDuck 1.3.1 für Windows 11 herunterladen](../../releases/latest)
+[MicDuck 1.4.0 für Windows 11 herunterladen](../../releases/latest)
 
 </div>
 
@@ -129,7 +129,7 @@ danach das Modell schweigt oder der Rechner abstürzt.
 
 ## In einem Klick eingerichtet
 
-1. `MicDuck-Setup-1.3.1.exe` aus den [Releases](../../releases) ausführen. Adminrechte braucht
+1. `MicDuck-Setup-1.4.0.exe` aus den [Releases](../../releases) ausführen. Adminrechte braucht
    der Installer nicht.
 2. Beim ersten Start fragt Pip, wie er arbeiten soll (lokal oder mit Cloud), und schlägt
    `Dokumente\Second Brain` als Vault vor.
@@ -168,7 +168,7 @@ wieder an. Die Deinstallation lässt den Vault unberührt.
 
 ## Installieren
 
-Lade `MicDuck-Setup-1.3.1.exe` aus den [Releases](../../releases) und führe sie aus. Der
+Lade `MicDuck-Setup-1.4.0.exe` aus den [Releases](../../releases) und führe sie aus. Der
 Installer legt MicDuck nach `%LOCALAPPDATA%\Programs\MicDuck`. Autostart, „Senden an“ und ein
 Desktop-Symbol kannst du dabei anhaken.
 
@@ -180,7 +180,7 @@ lokale Sprache (mit NVIDIA etwa 3 GB). Obsidian zum Lesen der Karten; den Vault 
 
 ## Stand
 
-Version 1.3.1, November 2026. Früh, aber im Alltag benutzbar. Was noch fehlt, steht ehrlich
+Version 1.4.0, November 2026. Früh, aber im Alltag benutzbar. Was noch fehlt, steht ehrlich
 dabei: Es gibt keine Signatur (daher SmartScreen), Ollama richtet Pip nicht selbst ein, und die
 Einstellungen werden gerade kompakter.
 
