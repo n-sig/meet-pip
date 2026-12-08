@@ -163,12 +163,14 @@ Privacy-Pause, dein Second Brain in Obsidian und die Einstellungen.
 
 ### Frag Pip
 
-Ein `?` am Anfang der Eingabezeile macht sie zur Frage an Pips Gedächtnis: alles, was er gefressen
-hat. Deine eigenen Notizen bleiben außen vor. Beim Tippen zeigt er Treffer, Enter öffnet den
-gewählten. Einfache Fragen wie „gestern“ oder „Links von letzter Woche“ beantwortet er ohne KI. Auf
-eine freie Frage („Worum ging es in dem Skript?“) antwortet eine KI mit Quellen, nach deinem
-Datenmodus. Notizen aus „Nur lokal“-Drops gehen dabei nie hinaus, und Pip speichert weder Frage
-noch Antwort.
+Ein `?` am Anfang der Eingabezeile macht sie zur Frage an deinen ganzen Vault: an alles, was Pip
+gefressen hat, und an deine eigenen Notizen. Beim Tippen zeigt er Treffer, Enter öffnet den
+gewählten. Einfache Fragen wie „gestern“ oder „Links von letzter Woche“ beantwortet er ohne KI. Bei
+einer freien Frage („Wie richte ich den Drucker ein?“) denkt Pip selbst nach: Er sucht, liest die
+passenden Notizen und zeigt dir dabei, was er gerade tut. Die Antwort nennt ihre Quellen, Befehle
+stehen als Block zum Kopieren, und unter „Nachfragen …“ knüpfst du an. `?fristen` zeigt, was bald
+fällig ist, und morgens meldet Pip sich einmal von selbst. Notizen aus „Nur lokal“-Drops gehen nie
+hinaus, und Pip speichert weder Frage noch Antwort.
 
 ### Pip redet mit dir
 
@@ -247,6 +249,9 @@ nichts raus.
   ausdrücklich erlaubst. Ist das Monatsbudget (ab Werk 5 $) aufgebraucht, arbeitet Pip lokal weiter.
 - **Pause**: Ein Klick im Schnellrad, und es geht nichts mehr nach draußen. Drops nimmt Pip
   trotzdem an und ordnet sie danach ein. Die Pause übersteht einen Neustart.
+- **Zwei Rechner**: PC und Laptop können denselben Vault nutzen, synchronisiert über OneDrive,
+  Proton Drive oder was du magst; Pip synchronisiert nichts selbst. Jede Notiz trägt, ob sie in die
+  Cloud darf. Was auf einem Rechner nur lokal entstand, schickt auch der andere nicht hinaus.
 - **Mit Rex**: Pip und Rex reden nur über eine lokale benannte Pipe, die nur dein Benutzerkonto
   öffnen kann. Was Pip an Rex gibt, ist geschwärzt.
 
@@ -261,14 +266,15 @@ fasst er nie wieder an.
 
 **Voraussetzungen:** Windows 11 (64 Bit), einmal Internet für die Einrichtung und etwa 0,6 GB Platz
 für die lokale Sprache (mit NVIDIA-Grafik etwa 3 GB). Obsidian zum Lesen der Karten. Für die
-Erweiterung Chrome, Edge oder Brave, für den Knopf MicDuck 1.6.0 oder neuer.
+Erweiterung Chrome, Edge oder Brave, für den Knopf mit Firmware 1.0.0 MicDuck 2.0.0.
 
 1. `MicDuck-Setup-<Version>.exe` aus den [Releases](../../releases) laden und ausführen.
    Adminrechte braucht der Installer nicht.
 2. **Windows warnt beim ersten Start** („Der Computer wurde durch Windows geschützt“), weil der
    Installer nicht signiert ist. Dann: **Weitere Informationen › Trotzdem ausführen.**
 3. Beim ersten Start fragt Pip, wie er arbeiten soll (lokal oder mit Cloud), und schlägt einen
-   Ordner „Second Brain“ in deinen Dokumenten als Vault vor. Nach **„Fertig“** legt er das Second
+   Ordner „Second Brain“ in deinen Dokumenten als Vault vor. Liegt dort schon ein MicDuck-Vault,
+   etwa vom anderen Rechner, macht er damit weiter. Nach **„Fertig“** legt er das Second
    Brain an und holt sich seine Ohren: whisper.cpp und ein deutsches Sprachmodell, direkt von
    GitHub und Hugging Face.
 
@@ -293,7 +299,9 @@ Die Erweiterung liegt im Programmordner, und du lädst sie selbst im Entwicklerm
 ### Update und Deinstallation
 
 **Update:** Beende Pip vorher (Rechtsklick auf Pip › Beenden) und starte dann den neuen
-Installer. Einstellungen und Vault bleiben.
+Installer. Einstellungen und Vault bleiben. Beim ersten Start einer neuen Version sichert Pip seine
+Daten selbst; mit dieser Sicherung und dem alten Installer kommst du zurück (siehe
+Release-Notizen).
 
 **Deinstallation:** Dein Vault bleibt unberührt. MicDucks eigene Daten und Einstellungen nimmt sie
 nur mit, wenn du ihre Frage danach bejahst. API-Schlüssel entfernst du selbst in der
@@ -301,15 +309,15 @@ Anmeldeinformationsverwaltung.
 
 ## Stand
 
-MicDuck 1.11.0 und Pip-Knopf-Firmware 0.6.0, November 2026. Früh, aber im Alltag benutzbar. Den
-Installer gibt es in den [Releases](../../releases/latest).
+MicDuck 2.0.0 und Pip-Knopf-Firmware 1.0.0, Dezember 2026: das erste runde Release, im Alltag auf
+PC und Laptop. Den Installer gibt es in den [Releases](../../releases/latest).
 
 Was noch fehlt, steht ehrlich dabei:
 
 - Der Installer ist nicht signiert, daher die Warnung von Windows.
 - Ollama richtet Pip nicht selbst ein.
 - Die Browser-Erweiterung läuft nur im Entwicklermodus.
-- Die Firmware des Knopfs ist bisher nicht veröffentlicht.
+- Die Firmware des Knopfs ist nicht öffentlich.
 - Hat Pip sich nicht beim Knopf angemeldet, weiß der Knopf nur, was er selbst gestartet hat. Liegt
   er falsch, kostet das höchstens einen Druck ins Leere.
 
